@@ -1,8 +1,10 @@
-graph TD
-  B@{ icon: "fa:peace", label: "Twitter for peace" }
-  C@{ icon: "fa:ban", label: "forbidden" }
-  D@{ icon: "fa:spinner", label: "Loading" }
-  E@{ icon: "fa:camera", label: "Camera perhaps?" }
-  B --> C
-  B --> D
-  B --> E
+sequenceDiagram
+    autonumber
+    User->>System: Login
+    alt is valid
+        System->>Database: Save Session
+        Database-->>System: ACK
+        System-->>User: Dashboard
+    else is invalid
+        System-->>User: Invalid Creds
+    end
