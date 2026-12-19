@@ -1,6 +1,8 @@
-sankey-beta
-  Bio-conversion,Losses,26.862
-  Bio-conversion,Solid,280.322
-  Bio-conversion,Gas,81.144
-  Paleo-material,Solid,16.026
-  Solar Energy,Bio-conversion,408.328
+graph TD
+  B@{ icon: "fa:peace", label: "Twitter for peace" }
+  C@{ icon: "fa:ban", label: "forbidden" }
+  D@{ icon: "fa:spinner", label: "Loading" }
+  E@{ icon: "fa:camera", label: "Camera perhaps?" }
+  B --> C
+  B --> D
+  B --> E
