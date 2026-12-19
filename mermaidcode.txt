@@ -1,7 +1,10 @@
-flowchart TD
-    A[Start] --> B{Is user logged in?}
-    B -->|Yes| C[Open Dashboard]
-    B -->|No| D[Show Login Page]
-    D --> E[Login]
-    E --> C
-    C --> F[End]
+sequenceDiagram
+    autonumber
+    User->>System: Login
+    alt is valid
+        System->>Database: Save Session
+        Database-->>System: ACK
+        System-->>User: Dashboard
+    else is invalid
+        System-->>User: Invalid Creds
+    end
